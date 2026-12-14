@@ -27,7 +27,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 h1, h2, h3 { font-family: var(--head); font-weight: 600; line-height: 1.15; margin: 0; letter-spacing: -.01em; }
-h1 { font-size: clamp(2.4rem, 4.8vw, 3.9rem); max-width: 13ch; letter-spacing: -.01em; }
+h1 { font-size: clamp(2.2rem, 4.4vw, 3.5rem); max-width: 16ch; letter-spacing: -.01em; }
 h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-bottom: .5em; }
 h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: .3em; }
 p { margin: 0 0 1em; }
@@ -57,7 +57,8 @@ nav a.btn { color: #fff; }
 
 /* Hero */
 .hero { padding: 72px 0 80px; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 64px; align-items: center; }
+.hero-photo { width: 100%; max-width: 380px; justify-self: end; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; border-radius: 6px; }
 .lead { font-size: 1.2rem; max-width: 30em; margin-top: 28px; }
 .cta-row { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: 28px; }
 
@@ -92,8 +93,15 @@ nav a.btn { color: #fff; }
 .steps li::before { content: counter(s); display: block; font-family: var(--head); font-weight: 600; font-size: 2rem; line-height: 1; color: var(--cobalt); margin-bottom: 14px; }
 .steps p { margin: 0; color: #3a4047; }
 
+/* FAQ */
+.faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; margin-top: 40px; }
+.faq h3 { font-size: 1.35rem; margin-bottom: .5em; }
+.faq p { margin: 0; color: #3a4047; max-width: 34em; }
+.faq .wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; align-items: center; background: var(--tint); padding: 36px; border-radius: 6px; }
+.faq .wide .chart { max-width: 440px; justify-self: end; width: 100%; }
+
 /* About */
-.about { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 64px; align-items: start; }
+.about { max-width: 760px; }
 .portrait { border-radius: 4px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; width: 100%; }
 .about p { max-width: 38em; }
 
@@ -124,7 +132,7 @@ nav a.btn { color: #fff; }
 @media (max-width: 900px) {
   .hero-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .about { grid-template-columns: 220px minmax(0, 1fr); gap: 36px; }
+  .faq .wide { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
   body { font-size: 16px; }
@@ -133,7 +141,11 @@ nav a.btn { color: #fff; }
   .block, .contact { padding: 60px 0; }
   .qs, .svc, .steps { grid-template-columns: minmax(0, 1fr); }
   .qs li { font-size: 1.2rem; }
-  .about { grid-template-columns: minmax(0, 1fr); }
-  .portrait { max-width: 240px; }
+  .faq { grid-template-columns: minmax(0, 1fr); }
+  .faq .wide { padding: 24px; }
+  .hero-photo { order: -1; width: 120px; aspect-ratio: 1; border-radius: 50%; object-position: 50% 22%; justify-self: start; }
+  .hero-grid { gap: 24px; }
+  .faq .wide .chart { justify-self: stretch; }
   .form { padding: 22px; }
 }
+.faq .wide .chart .band { fill: #fff; }
