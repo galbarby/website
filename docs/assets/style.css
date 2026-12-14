@@ -57,7 +57,7 @@ nav a.btn { color: #fff; }
 
 /* Hero */
 .hero { padding: 72px 0 80px; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 64px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: center; }
 .lead { font-size: 1.2rem; max-width: 30em; margin-top: 28px; }
 .cta-row { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: 28px; }
 
@@ -85,6 +85,7 @@ nav a.btn { color: #fff; }
 .svc { margin: 32px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 56px; }
 .svc dt { font-family: var(--head); font-weight: 600; font-size: 1.2rem; color: var(--cobalt-dk); margin-bottom: 4px; }
 .svc dd { margin: 0; max-width: 34em; }
+.svc .ex { display: block; margin-top: 6px; color: var(--muted); font-size: .95rem; }
 
 .steps { list-style: none; margin: 36px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: s; }
 .steps li { counter-increment: s; border-top: 2px solid var(--cobalt); padding-top: 18px; }
