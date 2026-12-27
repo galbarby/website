@@ -8,19 +8,6 @@ questions.forEach((q) => q.addEventListener('click', () => {
   });
 }));
 
-// Chart bars: hover, focus or tap shows the value in the line below the chart
-document.querySelectorAll('.ans').forEach((answer) => {
-  const line = answer.querySelector('.read');
-  answer.querySelectorAll('[data-say]').forEach((bar) => {
-    const show = () => {
-      line.textContent = bar.dataset.say;
-      answer.querySelectorAll('.on').forEach((b) => b.classList.remove('on'));
-      bar.classList.add('on');
-    };
-    ['mouseenter', 'focus', 'click'].forEach((type) => bar.addEventListener(type, show));
-  });
-});
-
 // Two views of the same chart: the first look, and what the data shows
 document.querySelectorAll('.seg').forEach((seg) => {
   const answer = seg.closest('.ans');

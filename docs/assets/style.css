@@ -62,11 +62,11 @@ summary::-webkit-details-marker { display: none; }
 
 /* Question panel */
 .panel { background: var(--petrol); color: #fff; border-radius: 28px; padding: 28px; }
-.qs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-.qs button { min-height: 64px; padding: 8px 18px; border-radius: 14px; text-align: start; line-height: 1.35; font-weight: 500; background: rgba(255, 255, 255, .09); }
+.qs { display: grid; gap: 8px; }
+.qs button { min-height: 52px; padding: 8px 18px; border-radius: 14px; text-align: start; line-height: 1.35; font-weight: 500; background: rgba(255, 255, 255, .09); }
 .qs button:hover { background: rgba(255, 255, 255, .17); }
 .qs button[aria-pressed="true"] { background: #fff; color: var(--ink); font-weight: 600; }
-.answers { margin-top: 20px; min-height: 464px; display: flex; flex-direction: column; gap: 14px; }
+.answers { margin-top: 24px; min-height: 464px; display: flex; flex-direction: column; gap: 14px; }
 .ans { flex: 1; display: flex; flex-direction: column; gap: 14px; }
 .say { font-size: 21px; line-height: 1.4; font-weight: 500; }
 .cap, .read { font-size: 15px; color: #c4dcd6; }
@@ -99,12 +99,6 @@ summary::-webkit-details-marker { display: none; }
 .dots .b { fill: var(--sea); opacity: 1; }
 .all .dots circle { fill: #fff; opacity: .85; }
 .plot .ends { direction: ltr; }
-.col.on i { filter: brightness(1.14); }
-.col.on span { font-weight: 700; }
-.hours { direction: ltr; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 8px; }
-.col { display: grid; grid-template-rows: 100px 32px auto; text-align: center; font-size: 15px; }
-.up { align-self: end; background: var(--sea); border-radius: 5px 5px 0 0; }
-.dn { align-self: start; background: var(--coral); border-radius: 0 0 5px 5px; }
 .fc { direction: ltr; position: relative; padding-inline-end: 44px; }
 .fc svg { display: block; width: 100%; height: 150px; }
 .fc path { fill: none; stroke-width: 4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
@@ -202,13 +196,9 @@ summary::-webkit-details-marker { display: none; }
   .who { gap: 16px; align-items: start; }
   .who img { width: 84px; height: 84px; }
   .panel { padding: 18px; border-radius: 22px; }
-  .qs { grid-template-columns: minmax(0, 1fr); }
-  .qs button { min-height: 50px; }
   .say { font-size: 19px; }
   .bars, .months { gap: 8px; }
   .answers { min-height: 480px; }
-  .hours { gap: 4px; }
-  .col { font-size: 14px; }
   .block, .contact { padding: 60px 0; }
   .steps { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
   .steps li { padding: 8px 68px 32px 0; }
