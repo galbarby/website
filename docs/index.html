@@ -116,25 +116,25 @@
           <svg viewBox="0 0 150 100" aria-hidden="true"><rect x="0" y="6" width="150" height="16"/><rect x="0" y="30" width="112" height="16"/><rect x="0" y="54" width="64" height="16"/><rect class="hot" x="0" y="78" width="22" height="16"/></svg>
           <h3>ניתוח נתונים</h3>
           <p>מה מוכר, מתי ולמי, מתוך הקופה, ההזמנות או קובצי האקסל שכבר יש לך.</p>
-          <details><summary>לראות דוגמה</summary><p>אילו מוצרים ושעות מכניסים הכי הרבה, ואילו כמעט לא תורמים לרווח.</p></details>
+          <details><summary>למשל?</summary><p>אילו מוצרים ושעות מכניסים הכי הרבה, ואילו כמעט לא תורמים לרווח.</p></details>
         </article>
         <article class="card">
           <svg viewBox="0 0 150 100" aria-hidden="true"><rect x="0" y="8" width="92" height="20"/><rect class="mid" x="95" y="8" width="30" height="20"/><rect class="hot" x="128" y="8" width="22" height="20"/><rect x="0" y="40" width="64" height="20"/><rect class="mid" x="67" y="40" width="44" height="20"/><rect class="hot" x="114" y="40" width="36" height="20"/><rect x="0" y="72" width="38" height="20"/><rect class="mid" x="41" y="72" width="40" height="20"/><rect class="hot" x="84" y="72" width="66" height="20"/></svg>
           <h3>סקרים</h3>
           <p>סקרי לקוחות ועובדים, מכתיבת השאלון ועד הדוח.</p>
-          <details><summary>לראות דוגמה</summary><p>סקר שביעות רצון שמראה מה הכי משפיע על הרצון של לקוחות לחזור.</p></details>
+          <details><summary>למשל?</summary><p>סקר שביעות רצון שמראה מה הכי משפיע על הרצון של לקוחות לחזור.</p></details>
         </article>
         <article class="card">
           <svg viewBox="0 0 150 100" aria-hidden="true"><path class="hotf" d="M96 52 150 10V72Z"/><path class="ln" d="M2 88 26 74 48 80 72 58 96 52"/><path class="ln dash" d="M96 52 150 40"/></svg>
           <h3>תחזיות</h3>
           <p>מה צפוי בחודשים הקרובים, ועד כמה אפשר לסמוך על זה.</p>
-          <details><summary>לראות דוגמה</summary><p>תחזית מכירות עם טווח של מה סביר שיקרה, כדי לתכנן מלאי וכוח אדם.</p></details>
+          <details><summary>למשל?</summary><p>תחזית מכירות עם טווח של מה סביר שיקרה, כדי לתכנן מלאי וכוח אדם.</p></details>
         </article>
         <article class="card">
           <svg viewBox="0 0 150 100" aria-hidden="true"><rect class="mid" x="0" y="6" width="70" height="36"/><rect class="hot" x="78" y="6" width="72" height="36"/><rect x="0" y="50" width="150" height="44"/><path class="ln inv" d="M10 82 40 70 70 76 104 60 140 64"/></svg>
           <h3>דשבורדים</h3>
           <p>המדדים שחשובים לעסק במסך אחד, מתעדכנים לאורך זמן.</p>
-          <details><summary>לראות דוגמה</summary><p>מסך אחד שמראה כל שבוע מכירות, לקוחות חוזרים ושביעות רצון, מול השבועות הקודמים.</p></details>
+          <details><summary>למשל?</summary><p>מסך אחד שמראה כל שבוע מכירות, לקוחות חוזרים ושביעות רצון, מול השבועות הקודמים.</p></details>
         </article>
       </div>
       <p class="also">אני עובד גם עם ארגונים שמאגדים חברים, על סקרי שכר ותנאי העסקה, ועם חוקרים שצריכים ייעוץ סטטיסטי.</p>
@@ -187,7 +187,7 @@
         <h2>קביעת שיחת היכרות</h2>
         <p class="next">מה קורה אחרי השליחה:</p>
         <ol>
-          <li>אקרא את מה שכתבת ואחזור אליך במייל.</li>
+          <li>אקרא את הפרטים ואחזור אליך במייל או בטלפון.</li>
           <li>נקבע שיחת היכרות. היא בחינם.</li>
           <li>אם יש התאמה, אשלח הצעת מחיר מסודרת.</li>
         </ol>
@@ -199,11 +199,12 @@
           <div class="field"><label for="f-name">שם</label><input id="f-name" type="text" name="name" required autocomplete="name" data-msg="צריך למלא שם."></div>
           <div class="field"><label for="f-org">עסק או ארגון <span class="opt">(לא חובה)</span></label><input id="f-org" type="text" name="organization" autocomplete="organization"></div>
           <div class="field"><label for="f-mail">אימייל</label><input id="f-mail" type="email" name="email" required autocomplete="email" dir="ltr" data-msg="צריך כתובת אימייל תקינה, כדי שאוכל לחזור אליך."></div>
-          <div class="field"><label for="f-msg">מה היית רוצה להבין על העסק?</label><textarea id="f-msg" name="message" rows="4" required data-msg="מספיק משפט אחד."></textarea></div>
+          <div class="field"><label for="f-phone">טלפון <span class="opt">(לא חובה)</span></label><input id="f-phone" type="tel" name="phone" autocomplete="tel" dir="ltr"></div>
+          <div class="field"><label for="f-msg">מה קורה היום בעסק שהיית רוצה להבין? <span class="opt">(לא חובה)</span></label><textarea id="f-msg" name="message" rows="4"></textarea></div>
           <button class="btn" type="submit">שליחת פרטים</button>
           <p class="status" role="alert" hidden></p>
         </form>
-        <div class="done" tabindex="-1" hidden><h3>הפרטים נשלחו, תודה</h3><p>אקרא ואחזור אליך במייל כדי לקבוע שיחת היכרות.</p></div>
+        <div class="done" tabindex="-1" hidden><h3>הפרטים נשלחו, תודה</h3><p>אקרא ואחזור אליך במייל או בטלפון כדי לקבוע שיחת היכרות.</p></div>
       </div>
     </div>
   </section>
